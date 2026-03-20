@@ -1,0 +1,2 @@
+pychromecast>=13.0.0
+gTTS>=2.4.0
