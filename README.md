@@ -29,7 +29,7 @@ Type anything, press Enter, and hear it spoken through your speaker.
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/abhiramanil/home-mini-speak.git
+git clone https://github.com/RhinoForgeCreations/home-mini-speak.git
 cd home-mini-speak
 ```
 
